@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시간별 실적 통계 종합</title>
+    <link rel="stylesheet" href="statistics.css">
+    <script src="https://unpkg.com/xlsx/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>시간별 실적 통계 종합</h1>
+            <div class="header-buttons">
+                <button id="download-excel">엑셀로 다운로드</button>
+                <button onclick="location.href='detail.html'">돌아가기</button>
+            </div>
+        </header>
+        <div class="table-container">
+            <table id="stats-table">
+                <thead>
+                    <tr>
+                        <th rowspan="2">날짜</th>
+                        <th rowspan="2">횟수</th>
+                        <th colspan="3">처리(건)</th>
+                        <th rowspan="2">전체 처리시간</th>
+                        <th rowspan="2">처리시간(예열+보류)</th>
+                        <th rowspan="2">평균처리시간(예열+보류)</th>
+                        <th colspan="2">전화</th>
+                        <th rowspan="2">완료건</th>
+                        <th rowspan="2">평균 완료시간</th>
+                    </tr>
+                    <tr>
+                        <th>합</th>
+                        <th>처리(예열)</th>
+                        <th>처리(기타)</th>
+                        <th>in</th>
+                        <th>out</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Data will be populated by JavaScript -->
+                </tbody>
+                <tfoot>
+                    <!-- Summary row will be populated by JavaScript -->
+                </tfoot>
+            </table>
+            <a href="#" class="to-top">TOP</a>
+        </div>
+    </div>
+    <script src="statistics.js"></script>
+</body>
+</html>

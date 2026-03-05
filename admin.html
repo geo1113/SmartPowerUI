@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>관리자 페이지 - 사용자 관리</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <h1>GEMS - 사용자 관리</h1>
+            <a href="index.html" class="btn-logout">로그아웃</a>
+        </header>
+
+        <main class="admin-main">
+            <section class="user-add-form">
+                <h2>신규 사용자 추가</h2>
+                <form id="addUserForm">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label for="name">명칭</label>
+                            <input type="text" id="name" placeholder="예: 본사 서버" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="newId">ID</label>
+                            <input type="text" id="newId" placeholder="사용자 ID" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="newPw">PW</label>
+                            <input type="password" id="newPw" placeholder="비밀번호" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="ip">IP 주소</label>
+                            <input type="text" id="ip" placeholder="예: 192.168.1.1">
+                        </div>
+                        <div class="input-group full-width">
+                            <label for="notes">기타사항</label>
+                            <textarea id="notes" placeholder="기타 참고사항을 입력하세요"></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-add-user">사용자 추가</button>
+                </form>
+            </section>
+
+            <section class="user-list-section">
+                <h2>사용자 목록</h2>
+                <div class="user-list-container">
+                    <table class="user-table">
+                        <thead>
+                            <tr>
+                                <th>명칭</th>
+                                <th>ID</th>
+                                <th>IP 주소</th>
+                                <th>기타사항</th>
+                                <th>작업</th>
+                            </tr>
+                        </thead>
+                        <tbody id="userList">
+                            <!-- 사용자 데이터가 여기에 동적으로 추가됩니다. -->
+                        </tbody>
+                    </table>
+                </div>
+                <p class="user-count">총 사용자: <span id="userCount">0</span> / 50</p>
+            </section>
+        </main>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>

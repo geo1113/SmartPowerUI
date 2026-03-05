@@ -1,1 +1,171 @@
-/* Add styles here */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+}
+
+.login-container {
+    display: flex;
+    width: 100%;
+    max-width: 900px;
+    min-height: 600px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px;
+}
+
+.login-branding {
+    flex: 1;
+    background-image: url('smartpowre_main_img.png');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.login-branding h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.login-branding p {
+    font-size: 20px;
+    margin: 0;
+}
+
+.login-form {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+}
+
+.form-header h2 {
+    font-size: 24px;
+    margin: 10px 0;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.input-group label {
+    display: none; /* Hide label, using placeholder instead */
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.password-group .toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #999;
+}
+
+.remember-me {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.remember-me input {
+    margin-right: 10px;
+}
+
+.remember-me label {
+    color: #666;
+}
+
+.btn-user,
+.btn-admin {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.btn-user {
+    background-color: #007bff;
+}
+
+.btn-admin {
+    background-color: #17a2b8;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #999;
+    font-size: 12px;
+}
+
+.copyright {
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+        min-height: 0;
+        height: auto;
+        width: 90%;
+    }
+
+    .login-branding {
+        min-height: 250px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .login-branding h1 {
+        font-size: 40px;
+    }
+
+    .login-branding p {
+        font-size: 16px;
+    }
+
+    .copyright {
+        margin-top: 20px;
+    }
+
+    .login-form {
+        padding: 30px;
+    }
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART POWER - 발전기 상세 정보</title>
+    <link rel="stylesheet" href="generator_detail.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="title">SMART POWER</span>
+        </header>
+        <div class="content-body">
+            <div class="grid-container">
+                <!-- Top Row -->
+                <div class="box demand-selection">
+                    <div class="box-title">DEMAND 선택(kW)</div>
+                    <div class="value-grid">
+                        <span class="label">목표 Peak</span><span class="value">1200.0 kW</span>
+                        <span class="label">예측 Peak</span><span class="value">1252.0 kW</span>
+                        <span class="label">기준 Peak</span><span class="value">2593.0 kW</span>
+                        <span class="label">현재 Peak</span><span class="value">940.0 kW</span>
+                        <span class="label">등기 Time</span><span class="value">667 sec</span>
+                    </div>
+                </div>
+                <div class="box tr-selection">
+                    <div class="box-title">TR 선택안됨</div>
+                    <button class="graph-button">피크추적그래프</button>
+                    <div class="tr-buttons">
+                        <button>자동</button>
+                        <button class="manual">수동</button>
+                    </div>
+                </div>
+                <div class="box off-power">
+                    <div class="box-title">OFF 판단 목표전력</div>
+                    <div class="value-grid">
+                        <span class="label">De</span><span class="value">1200.0 kW</span>
+                        <span class="label">TR</span><span class="value">450.0 kW</span>
+                    </div>
+                </div>
+                <div class="box predicted-power">
+                    <div class="box-title">예측전력</div>
+                    <div class="value-large">1252.0 kW</div>
+                </div>
+                 <div class="box load-supply">
+                    <div class="box-title">부하공급전력</div>
+                    <div class="value-large">0.0 kW</div>
+                </div>
+                <div class="box correction-power">
+                    <div class="box-title">보정전력</div>
+                    <div class="value-large">0 kW</div>
+                </div>
+
+                <!-- Second Row -->
+                <div class="box control-interval">
+                    <div class="box-title">제어간격</div>
+                    <div class="value-large">120 sec</div>
+                </div>
+                <div class="box count">
+                    <div class="box-title">COUNT</div>
+                    <div class="value-large">0 sec</div>
+                </div>
+                <div class="box target-peak">
+                    <div class="box-title">목표피크</div>
+                    <div class="value-large black-bg"></div>
+                </div>
+                <div class="box off-decision">
+                    <div class="box-title">OFF 판단</div>
+                    <div class="value-large black-bg"></div>
+                </div>
+            </div>
+
+            <!-- Flow Diagram -->
+            <div class="flow-diagram-container">
+                <div class="flow-diagram">
+                    <div id="kepco" class="flow-item">
+                        <div class="data left">전 압 3337.5 V<br>주파수 60.0 hz<br>전 력 37.2 kW</div>
+                        <div class="circle">KEPCO</div>
+                    </div>
+                    <div id="acb" class="flow-item">
+                        <div class="circle">ACB</div>
+                    </div>
+                    <div id="load" class="flow-item">
+                        <div class="circle">LOAD</div>
+                        <div class="data right">부하공급량<br>공급전력 37.2 kW<br>한전부담 100.0 %<br>발전기부담 0.0 %</div>
+                    </div>
+                    <div id="gen" class="flow-item">
+                        <a href="detail.html" class="circle-link">
+                            <div class="circle gen-circle"><img src="generator.png" alt="Generator"/></div>
+                        </a>
+                        <div class="data right">발전기용량 450.0 kW<br>전 압 0.0 V<br>주파수 0.0 hz<br>전 력 0.0 kW<br>부하율 0.0 %<br>G1선택안됨 GEN-OFF</div>
+                    </div>
+
+                    <svg class="connections">
+                        <line x1="23%" y1="50%" x2="48%" y2="50%" class="line-red"/>
+                        <line x1="52%" y1="50%" x2="78%" y2="50%" class="line-green"/>
+                        <line x1="50%" y1="54%" x2="50%" y2="78%" class="line-red"/>
+                    </svg>
+                </div>
+            </div>
+             <div class="main-button-container">
+                 <button onclick="location.href='index.html'">MAIN</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

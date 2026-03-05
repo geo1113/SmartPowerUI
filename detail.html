@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART POWER - 발전기 상세</title>
+    <link rel="stylesheet" href="detail.css">
+</head>
+<body>
+    <div class="main-container">
+        <header>
+            <span>SMART POWER</span>
+        </header>
+
+        <div class="dashboard-grid">
+            <div class="left-column">
+                <div class="panel">
+                    <div class="panel-title">최대피크(kW) 자료보기</div>
+                    <hr>
+                    <div class="button-group full-width">
+                        <a href="statistics.html"><button>분별 자료보기</button></a>
+                        <a href="statistics.html"><button>시간별 자료보기</button></a>
+                        <a href="statistics.html"><button>일별 자료보기</button></a>
+                        <a href="statistics.html"><button>주별 자료보기</button></a>
+                        <a href="statistics.html"><button>년별 자료보기</button></a>
+                    </div>
+                </div>
+                <div class="panel">
+                    <div class="panel-title">발전공급전력(kW) 자료보기</div>
+                    <hr>
+                    <div class="button-group full-width">
+                        <a href="statistics.html"><button>분별 자료보기</button></a>
+                        <a href="statistics.html"><button>시간별 자료보기</button></a>
+                        <a href="statistics.html"><button>일별 자료보기</button></a>
+                        <a href="statistics.html"><button>주별 자료보기</button></a>
+                        <a href="statistics.html"><button>년별 자료보기</button></a>
+                        <a href="statistics.html"><button>발전기 가동시간</button></a>
+                    </div>
+                </div>
+                <div class="panel">
+                    <div class="panel-title">발전기 및 DPF 정보</div>
+                    <div class="info-display">
+                        <span>냉각수 온도</span>
+                        <span class="value">120.8 &deg;C</span>
+                    </div>
+                    <div class="info-display">
+                        <span>오일압력</span>
+                        <span class="value">1111.3 bar</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="center-column panel">
+                <a href="generator_detail.html">
+                    <img src="generator.png" alt="발전기" class="generator-image">
+                </a>
+                <button class="off-button">OFF</button>
+            </div>
+
+            <div class="right-column">
+                <div class="panel" style="flex-grow: 1;">
+                    <div class="panel-title">발전기</div>
+                    <div class="status-list">
+                        <div class="status-item"><span>1st 한전전압</span><span class="status-value green">0.0 V</span></div>
+                        <div class="status-item"><span>R상 전압</span><span class="status-value green">0.0 V</span></div>
+                        <div class="status-item"><span>S상 전압</span><span class="status-value green">0.0 V</span></div>
+                        <div class="status-item"><span>T상 전압</span><span class="status-value green">0.0 V</span></div>
+                        <div class="status-item"><span>R상 전류</span><span class="status-value yellow">0.0 A</span></div>
+                        <div class="status-item"><span>S상 전류</span><span class="status-value yellow">0.0 A</span></div>
+                        <div class="status-item"><span>T상 전류</span><span class="status-value yellow">0.0 A</span></div>
+                        <div class="status-item"><span>주파수</span><span class="status-value green">0.0 Hz</span></div>
+                        <div class="status-item"><span>유효전력</span><span class="status-value">0.0 kWAR</span></div>
+                        <div class="status-item"><span>무효전력</span><span class="status-value">0.0 kVAR</span></div>
+                        <div class="status-item"><span>전력량</span><span class="status-value">1718030.9 kWH</span></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="main-button-container">
+                 <button onclick="location.href='index.html'">MAIN</button>
+                 <div class="mobile-menu-handle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                 </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
